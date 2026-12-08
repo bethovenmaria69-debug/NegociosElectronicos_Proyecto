@@ -1,0 +1,8 @@
+{
+  "name": "petworld",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "C:\\xampp\\php\\php.exe -S localhost:8000"
+  }
+}
